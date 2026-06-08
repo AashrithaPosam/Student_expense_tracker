@@ -2,7 +2,7 @@ import axios from 'axios';
 
 // Create an Axios instance with base API URL
 const api = axios.create({
-  baseURL: '/api', // Relative path to work with the Vite local proxy
+  baseURL: 'https://student-expense-tracker-5b55.onrender.com/api', // Relative path to work with the Vite local proxy
   headers: {
     'Content-Type': 'application/json'
   }
